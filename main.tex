@@ -1,0 +1,391 @@
+% Orchestral & Choral Concert Program Booklet Template in LaTeX
+% Author: @g-r-kin-research (2026)
+% Note: Created from scratch; AI assisted with generating placeholder text and chapter instructions.
+
+\documentclass[11pt, oneside]{report}
+
+% ==========================================================
+% DO NOT EDIT ABOVE \begin{document} (Packages & Booklet Setup)
+% ==========================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[
+    paperwidth=7in,
+    paperheight=8.5in,
+    margin=1.5cm
+]{geometry} % Custom 7" x 8.5" half-letter booklet dimensions
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage[cmintegrals,cmbraces]{newtxmath}
+\usepackage{ebgaramond}
+\usepackage{ebgaramond-maths}
+
+\usepackage[
+    hidelinks,
+    pdftitle={Concert Program Booklet Template},
+    pdfauthor={g-r-kin-research}
+]{hyperref}
+\urlstyle{same}
+
+% Offset PDF Table of Contents hyperlink targets so headings land comfortably below the top edge
+\newcommand{\headinganchor}{\raisebox{3.5\baselineskip}[0pt][0pt]{\phantomsection}}
+
+% Custom Chapter & Section Heading Styling
+\titleformat{\chapter}
+  {\normalfont\huge\bfseries\itshape\centering}
+  {\chaptertitlename\ \thechapter}{20pt}
+  {\headinganchor\Huge}
+  [\vspace{1ex}\titlerule]
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries}
+  {\sectiontitlename\ \thesection}{20pt}
+  {\headinganchor\Large}
+
+\titlespacing*{\chapter}{0pt}{0pt}{1em}
+
+% ==========================================================
+
+\begin{document}
+
+% --- 1. COVER / TITLE PAGE ---
+\begin{titlepage}
+    \centering
+    \vspace*{1.5cm}
+    {\Large \textsc{Name of University or Performing Organization}} \\
+    \vspace{0.5cm}
+    {\large \textit{Department Name / Ensemble Name}} \\
+    
+    \vspace{1.8cm}
+    {\Huge \textbf{Concert Title}} \\
+    \vspace{0.5cm}
+    {\Large \textit{Subtitle or Season Theme}} \\
+    
+    \vspace{1.8cm}
+    {\large Conducted by \textbf{Conductor Name}} \\
+    \vspace{0.3cm}
+    {\normalsize Collaborative Pianist: \textbf{Pianist Name}} \\
+    
+    \vfill
+    {\normalsize Day of Week, Month Day, Year at Time} \\
+    {\normalsize Venue / Concert Hall Name, City, Province/State} \\
+\end{titlepage}
+
+% --- 2. FRONT MATTER ---
+\chapter*{Territorial Acknowledgement}
+\thispagestyle{empty}
+
+\textit{Provide your institution's or venue's official territorial acknowledgement recognizing the Indigenous Nations and treaty lands on which the performance takes place.}
+\bigskip
+
+[Name of Organization or Venue] acknowledges that we gather on the traditional territory of [Indigenous Nations / Treaty Territory].
+
+\chapter*{Dedication}
+\thispagestyle{empty}
+
+\textit{Include an optional dedication honoring an individual, mentor, patron, or community, or delete this chapter if not needed.}
+\bigskip
+
+\begin{center}
+    \textit{This concert is dedicated to [Honouree Name(s) / Community / Memory], \\
+    whose support and passion for music continue to inspire our ensemble.}
+\end{center}
+
+\chapter*{Author's Acknowledgements}
+\thispagestyle{empty}
+
+\textit{Briefly thank the concert committee, musicians, guest artists, stage crew, and patrons who helped bring the performance and booklet together.}
+\bigskip
+
+This concert booklet was prepared by [Your Name / Program Committee]. We would like to thank our musicians, guest artists, stage crew, and patrons for their support of live choral and orchestral music.
+
+\tableofcontents
+\thispagestyle{empty}
+
+% --- 3. CONCERT PROGRAMME ---
+\clearpage
+\pagestyle{plain}
+\pagenumbering{arabic}
+\chapter*{Programme}
+\addcontentsline{toc}{chapter}{Programme}
+
+\textit{List works in performance order, right-aligning composer names and dates (\texttt{\textbackslash hfill}). Include soloists, collaborative pianists, or arrangers centered beneath each work as needed.}
+\vspace{0.75em}
+
+\textbf{Title of Opening Work} \hfill Composer Name (b. Year)
+
+\textbf{Title of Second Work (from \textit{Larger Work})} \hfill Composer Name (Year--Year)
+\begin{center}
+    Soloists: Performer Name 1, Performer Name 2
+\end{center}
+\vspace{0.5em}
+
+\textbf{Title of Third Work} \hfill Composer Name (Year--Year)
+\begin{center}
+    Collaborative Pianist: Pianist Name \\
+    Soloist: Performer Name
+\end{center}
+\vspace{0.5em}
+
+\textbf{Title of Arranged Work} \hfill Original Composer; arr. Arranger Name
+\begin{center}
+    Soloist: Performer Name
+\end{center}
+\vspace{0.5em}
+
+\begin{center}
+    \textit{--- Intermission (15 Minutes) ---}
+\end{center}
+\vspace{0.5em}
+
+\textbf{Title of Second-Half Work} \hfill Composer Name (Year--Year)
+\begin{center}
+    Soprano Descant: Performer Name 1 \& Performer Name 2
+\end{center}
+\vspace{0.5em}
+
+\textbf{Title of Closing Work} \hfill Composer Name (b. Year)
+
+% --- 4. PROGRAMME NOTES & TEXTS ---
+\chapter*{Programme Notes}
+\addcontentsline{toc}{chapter}{Programme Notes}
+
+\textit{Provide 1--2 concise paragraphs (150--250 words) per work introducing historical background, compositional style, and listening highlights for a general audience.}
+\bigskip
+
+\textbf{Title of Opening Work} --- \textit{Composer Name (b. Year)} \\
+Provide 1--2 concise paragraphs introducing the historical background, compositional style, and musical highlights of the opening piece for the audience.
+
+\bigskip
+\textbf{Title of Featured Work} --- \textit{Composer Name (Year--Year)} \\
+Describe the text source, instrumentation, structural form, or dramatic context of the work here.
+
+\bigskip
+\textbf{Title of Closing Work} --- \textit{Composer Name (b. Year)} \\
+Summarize the expressive character, harmonic themes, or connection to the overall concert programme here.
+
+\chapter*{Texts \& Translations}
+\addcontentsline{toc}{chapter}{Texts \& Translations}
+
+\textit{Present original vocal texts in the left column alongside English translations in the right column, using \texttt{\textbackslash columnbreak} to align stanzas cleanly.}
+\bigskip
+
+\textbf{Title of Vocal Work 1} --- \textit{Composer Name}
+\begin{multicols}{2}
+\textit{Original Language} \\
+Stanza 1, Line 1 of original text \\
+Stanza 1, Line 2 of original text \\
+Stanza 1, Line 3 of original text \\
+Stanza 1, Line 4 of original text
+
+\columnbreak
+
+\textit{English Translation} \\
+Stanza 1, Line 1 of English translation \\
+Stanza 1, Line 2 of English translation \\
+Stanza 1, Line 3 of English translation \\
+Stanza 1, Line 4 of English translation
+\end{multicols}
+
+\bigskip
+\textbf{Title of Vocal Work 2} --- \textit{Composer Name}
+\begin{multicols}{2}
+\textit{Original Language} \\
+Stanza 1, Line 1 of original text \\
+Stanza 1, Line 2 of original text \\
+Stanza 1, Line 3 of original text \\
+Stanza 1, Line 4 of original text
+
+\columnbreak
+
+\textit{English Translation} \\
+Stanza 1, Line 1 of English translation \\
+Stanza 1, Line 2 of English translation \\
+Stanza 1, Line 3 of English translation \\
+Stanza 1, Line 4 of English translation
+\end{multicols}
+
+% --- 5. PERSONNEL ---
+\chapter*{The Orchestra}
+\addcontentsline{toc}{chapter}{The Orchestra}
+
+\textit{List instrumentalists in standard orchestral score order (Strings, Woodwinds, Brass, Percussion), noting Concertmaster and Principal chairs.}
+\bigskip
+
+\begin{multicols}{2}
+\textbf{Violin I} \\
+Performer Name 1 (\textit{Concertmaster}) \\
+Performer Name 2 \\
+Performer Name 3
+
+\bigskip
+\textbf{Violin II} \\
+Performer Name 1 (\textit{Principal}) \\
+Performer Name 2 \\
+Performer Name 3
+
+\bigskip
+\textbf{Viola} \\
+Performer Name 1 (\textit{Principal}) \\
+Performer Name 2
+
+\bigskip
+\textbf{Cello} \\
+Performer Name 1 (\textit{Principal}) \\
+Performer Name 2
+
+\bigskip
+\textbf{Double Bass} \\
+Performer Name 1
+
+\columnbreak
+
+\textbf{Flute} \\
+Performer Name 1 \\
+Performer Name 2
+
+\bigskip
+\textbf{Oboe} \\
+Performer Name 1 \\
+Performer Name 2
+
+\bigskip
+\textbf{Clarinet} \\
+Performer Name 1 \\
+Performer Name 2
+
+\bigskip
+\textbf{Bassoon} \\
+Performer Name 1
+
+\bigskip
+\textbf{Horn \& Trumpet} \\
+Performer Name 1 \\
+Performer Name 2
+
+\bigskip
+\textbf{Timpani \& Percussion} \\
+Performer Name 1
+\end{multicols}
+
+\chapter*{The Chorus}
+\addcontentsline{toc}{chapter}{The Chorus}
+
+\textit{List choir members alphabetically by voice part (Soprano, Alto, Tenor, Bass).}
+
+\section*{Soprano}
+\addcontentsline{toc}{section}{Soprano}
+\begin{multicols}{2}
+Performer Name 1 \\
+Performer Name 2 \\
+Performer Name 3 \\
+Performer Name 4 \\
+Performer Name 5 \\
+Performer Name 6
+\end{multicols}
+
+\section*{Alto}
+\addcontentsline{toc}{section}{Alto}
+\begin{multicols}{2}
+Performer Name 1 \\
+Performer Name 2 \\
+Performer Name 3 \\
+Performer Name 4 \\
+Performer Name 5 \\
+Performer Name 6
+\end{multicols}
+
+\section*{Tenor}
+\addcontentsline{toc}{section}{Tenor}
+\begin{multicols}{2}
+Performer Name 1 \\
+Performer Name 2 \\
+Performer Name 3 \\
+Performer Name 4 \\
+Performer Name 5 \\
+Performer Name 6
+\end{multicols}
+
+\section*{Bass}
+\addcontentsline{toc}{section}{Bass}
+\begin{multicols}{2}
+Performer Name 1 \\
+Performer Name 2 \\
+Performer Name 3 \\
+Performer Name 4 \\
+Performer Name 5 \\
+Performer Name 6
+\end{multicols}
+
+% --- 6. BIOGRAPHIES ---
+\chapter*{Biographies}
+\addcontentsline{toc}{chapter}{Biographies}
+
+\textit{Include concise third-person biographies (75--120 words each) highlighting musical training, ensemble affiliations, and solo credits.}
+
+\section*{Conductor}
+\addcontentsline{toc}{section}{Conductor}
+\textbf{Conductor Name} is an active choral and orchestral conductor. Include education, notable ensembles led, and artistic highlights here.
+
+\section*{Soloists \& Collaborative Artists}
+\addcontentsline{toc}{section}{Soloists \& Collaborative Artists}
+\textbf{Pianist Name} is a collaborative pianist and music director. Include performance credits, degrees, and musical affiliations here.
+
+\bigskip
+\textbf{Soloist Name 1} is a vocalist or instrumentalist studying [Program Name]. Include solo highlights here.
+
+\section*{Guest Artists}
+\addcontentsline{toc}{section}{Guest Artists}
+Add biographies for any featured guest soloists or instrumentalists here.
+
+\section*{Composer Biographies}
+\addcontentsline{toc}{section}{Composer Biographies}
+Include brief biographical notes for living or featured composers on the programme.
+
+% --- 7. ABOUT THE ENSEMBLE ---
+\chapter*{About the Ensemble}
+\addcontentsline{toc}{chapter}{About the Ensemble}
+
+\textit{Introduce the ensemble's history, repertoire focus, membership eligibility, and upcoming audition or rehearsal details.}
+\bigskip
+
+\textbf{Ensemble Name} is a mixed-voice ensemble open to students, faculty, and community musicians. Describe the ensemble's history, repertoire focus, and mission here.
+
+\bigskip
+\textbf{Upcoming Auditions \& Rehearsals:} Auditions for the upcoming term will take place on [Date] at [Location]. Rehearsals are held weekly on [Day of Week] at [Time]. Contact [email@example.com] for audition details.
+
+% --- 8. PRODUCTION CREDITS & SUPPORTERS ---
+\chapter*{Production Credits \& Supporters}
+\addcontentsline{toc}{chapter}{Production Credits \& Supporters}
+
+\textit{Acknowledge ensemble management, music librarians, stage crew, recording engineers, and institutional or community sponsors.}
+
+\section*{Production \& Artistic Staff}
+\addcontentsline{toc}{section}{Production \& Artistic Staff}
+\begin{multicols}{2}
+\textbf{Ensemble Manager} \\
+Staff Name 1
+
+\bigskip
+\textbf{Music Librarian} \\
+Staff Name 2
+
+\columnbreak
+
+\textbf{Stage \& Technical Crew} \\
+Staff Name 3
+
+\bigskip
+\textbf{Audio/Video Recording} \\
+Staff Name 4
+\end{multicols}
+
+\section*{Donors \& Community Supporters}
+\addcontentsline{toc}{section}{Donors \& Community Supporters}
+[Ensemble Name] gratefully acknowledges the generous support of [Department / Granting Organization / Community Sponsors] for making this season possible.
+
+\end{document}
